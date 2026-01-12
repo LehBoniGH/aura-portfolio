@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Engineering & Design Architecture</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syncopate:wght@700&family=Playfair+Display:ital,wght@0,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <span class="logo-loader">AURA</span>
+            <div class="load-bar-bg"><div id="load-bar" class="load-bar"></div></div>
+            <span id="load-perc">0%</span>
+        </div>
+    </div>
+
+    <div class="cursor-follower"></div>
+    <div class="cursor-main"></div>
+
+    <header class="navbar">
+        <a href="#" class="logo magnetic">AU<span>RA</span></a>
+        <nav class="desktop-nav">
+            <a href="#projects" class="nav-link magnetic">Projetos</a>
+            <a href="#expertise" class="nav-link magnetic">Expertise</a>
+            <a href="#contact" class="nav-link magnetic">Contato</a>
+        </nav>
+        <div class="header-actions">
+            <button id="theme-switcher" class="theme-switcher magnetic">
+                <div class="theme-icon"></div>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-full">
+            <div class="hero-bg-overlay"></div>
+            <div class="container">
+                <div class="hero-text-wrap">
+                    <h1 class="glitch-text" data-text="ARQUITETURA">ARQUITETURA</h1>
+                    <h2 class="sub-hero">CONSTRUINDO O SILÊNCIO <i>DIGITAL</i></h2>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats" class="stats-section">
+            <div class="container stats-grid">
+                <div class="stat-item" data-reveal>
+                    <span class="stat-number" data-target="150">0</span><span class="stat-plus">+</span>
+                    <p>Projetos Entregues</p>
+                </div>
+                <div class="stat-item" data-reveal>
+                    <span class="stat-number" data-target="12">0</span>
+                    <p>Prêmios Internacionais</p>
+                </div>
+                <div class="stat-item" data-reveal>
+                    <span class="stat-number" data-target="98">0</span><span class="stat-plus">%</span>
+                    <p>Satisfação Global</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="portfolio-section">
+            <div class="container">
+                <div class="section-info">
+                    <h2 class="reveal-type">Portfolio Selecionado</h2>
+                    <div class="filter-group">
+                        <button class="filter-btn active" data-cat="all">All Works</button>
+                        <button class="filter-btn" data-cat="lux">Luxo</button>
+                        <button class="filter-btn" data-cat="min">Minimalista</button>
+                    </div>
+                </div>
+                <div class="projects-masonry" id="project-grid">
+                    </div>
+            </div>
+        </section>
+
+        <section id="stats" class="stats-container" data-reveal>
+    <div class="container">
+            <div class="stats-row">
+                <div class="stat-box">
+                    <span class="stat-number" data-target="12">0</span>
+                    <p>Anos de Experiência</p>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number" data-target="84">0</span>
+                    <p>Projetos Internacionais</p>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number" data-target="15">0</span>
+                    <p>Prêmios de Design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-expanded container">
+        <div class="section-header" data-reveal>
+            <span class="tag">O QUE FAZEMOS</span>
+            <h2 class="section-title">Soluções <i>Arquitetônicas</i></h2>
+        </div>
+        
+        <div class="services-grid-new">
+            <div class="s-card" data-reveal>
+                <div class="s-icon">✧</div>
+                <h3>Concept Design</h3>
+                <p>Criação de narrativas visuais únicas para espaços que contam histórias.</p>
+            </div>
+            <div class="s-card" data-reveal>
+                <div class="s-icon">✧</div>
+                <h3>Master Planning</h3>
+                <p>Planejamento urbano sustentável com foco em mobilidade e ecologia.</p>
+            </div>
+            <div class="s-card" data-reveal>
+                <div class="s-icon">✧</div>
+                <h3>Visualização 3D</h3>
+                <p>Renderizações hiper-realistas que antecipam a realidade do projeto.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" data-reveal>
+        <div class="container">
+            <div class="cta-box">
+                <h2>Pronto para elevar seu <br><i>padrão de vida?</i></h2>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Seu melhor e-mail">
+                    <button class="magnetic">INSCREVER-SE</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <section id="expertise" class="expertise-section container">
+        <div class="expertise-grid">
+            <div class="expertise-text" data-reveal>
+                <h2 class="section-title">Nossa <i>Expertise</i></h2>
+                <p>Dominamos as tecnologias de ponta para entregar experiências digitais que refletem a precisão da arquitetura física.</p>
+            </div>
+            <div class="skills-container" data-reveal>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Arquitetura de UI</span><span>95%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Design Sensorial</span><span>88%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Engenharia de Front-end</span><span>92%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 92%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="methodology container">
+        <h2 class="section-title" data-reveal>O <i>Processo</i></h2>
+        <div class="method-grid">
+            <div class="method-card" data-reveal>
+                <span class="step-num">01</span>
+                <h3>Imersão</h3>
+                <p>Entendemos a essência do espaço e as necessidades sensoriais do cliente.</p>
+            </div>
+            <div class="method-card" data-reveal>
+                <span class="step-num">02</span>
+                <h3>Prototipagem</h3>
+                <p>Desenvolvemos modelos digitais de alta fidelidade antes da execução.</p>
+            </div>
+            <div class="method-card" data-reveal>
+                <span class="step-num">03</span>
+                <h3>Refinamento</h3>
+                <p>Ajustes milimétricos em luz, textura e performance.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section container" data-reveal>
+        <h2 class="section-title">Perguntas <i>Frequentes</i></h2>
+        <div class="accordion">
+            <div class="accordion-item">
+                <button class="accordion-header magnetic">Como funciona o prazo de entrega?</button>
+                <div class="accordion-content">
+                    <p>Nossos projetos seguem um cronograma rigoroso de 8 a 12 semanas, garantindo excelência em cada detalhe.</p>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-header magnetic">Vocês atendem projetos internacionais?</button>
+                <div class="accordion-content">
+                    <p>Sim, operamos globalmente com foco em residências de luxo e espaços comerciais em capitais do design.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand" data-reveal>
+            <a href="#" class="logo">AU<span>RA</span></a>
+            <p>Arquitetura que transcende o tempo através do minimalismo e da precisão técnica.</p>
+        </div>
+        
+        <div class="footer-links" data-reveal>
+            <h4>Navegação</h4>
+            <ul>
+                <li><a href="#projects" class="magnetic">Projetos</a></li>
+                <li><a href="#expertise" class="magnetic">Expertise</a></li>
+                <li><a href="#contact" class="magnetic">Contato</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-social" data-reveal>
+            <h4>Social</h4>
+            <div class="social-icons">
+                <a href="#" class="magnetic">LinkedIn</a>
+                <a href="#" class="magnetic">Behance</a>
+                <a href="#" class="magnetic">Instagram</a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom container">
+        <p>&copy; <span id="year"></span> AURA Studio. Todos os direitos reservados.</p>
+        <p>Design & Code by Letícia Boni</p>
+    </div>
+</footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
